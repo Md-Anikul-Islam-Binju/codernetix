@@ -41,8 +41,8 @@ class ProductController extends Controller
             $product = new Product();
             $product->product_category_id = $request->product_category_id;
             $product->title = $request->title;
-            $product->key_highlights = $request->key_highlights;
-            $product->long_details = $request->long_details;
+            $product->frontend_details = $request->frontend_details;
+            $product->backend_details = $request->backend_details;
             $product->link = $request->link;
             $product->credential = $request->credential;
             $product->image = $file;
@@ -66,8 +66,8 @@ class ProductController extends Controller
             $product = Product::find($id);
             $product->product_category_id = $request->product_category_id;
             $product->title = $request->title;
-            $product->key_highlights = $request->key_highlights;
-            $product->long_details = $request->long_details;
+            $product->frontend_details = $request->frontend_details;
+            $product->backend_details = $request->backend_details;
             $product->link = $request->link;
             $product->credential = $request->credential;
             $product->status = $request->status;

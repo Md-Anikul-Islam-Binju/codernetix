@@ -14,8 +14,8 @@ class Product extends Model
         'image',
         'link',
         'credential',
-        'key_highlights',
-        'long_details',
+        'frontend_details',
+        'backend_details',
         'status',
     ];
 

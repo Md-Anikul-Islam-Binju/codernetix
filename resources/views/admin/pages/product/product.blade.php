@@ -167,8 +167,8 @@
                                                 <div class="row">
                                                     <div class="col-12">
                                                         <div class="mb-3">
-                                                            <label>Key Highlights</label>
-                                                            <textarea id="summernoteEdit{{ $productData->id }}" name="key_highlights">{{ $productData->key_highlights }}</textarea>
+                                                            <label>Frontend Details</label>
+                                                            <textarea id="summernoteEdit{{ $productData->id }}" name="frontend_details">{{ $productData->frontend_details }}</textarea>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -176,8 +176,8 @@
                                                 <div class="row">
                                                     <div class="col-12">
                                                         <div class="mb-3">
-                                                            <label>Long Details</label>
-                                                            <textarea id="summernoteEditLong{{ $productData->id }}" name="long_details">{{ $productData->long_details }}</textarea>
+                                                            <label>Backend Details</label>
+                                                            <textarea id="summernoteEditLong{{ $productData->id }}" name="backend_details">{{ $productData->backend_details }}</textarea>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -271,16 +271,16 @@
                         <div class="row">
                             <div class="col-12">
                                 <div class="mb-3">
-                                    <label> Key Highlights </label>
-                                    <textarea id="summernote" name="key_highlights"></textarea>
+                                    <label> Frontend Details </label>
+                                    <textarea id="summernote" name="frontend_details"></textarea>
                                 </div>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-12">
                                 <div class="mb-3">
-                                    <label> Long Details </label>
-                                    <textarea id="summernotelong" name="long_details"></textarea>
+                                    <label> Backend Details </label>
+                                    <textarea id="summernotelong" name="backend_details"></textarea>
                                 </div>
                             </div>
                         </div>

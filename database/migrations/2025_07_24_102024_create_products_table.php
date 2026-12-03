@@ -20,8 +20,8 @@ return new class extends Migration
             $table->string('image')->nullable();
             $table->string('link')->nullable();
             $table->string('credential')->nullable();
-            $table->text('key_highlights')->nullable();
-            $table->longText('long_details')->nullable();
+            $table->longText('frontend_details')->nullable();
+            $table->longText('backend_details')->nullable();
             $table->tinyInteger('status')->default(1); // 1 for active, 0 for inactive
             $table->timestamps();
         });

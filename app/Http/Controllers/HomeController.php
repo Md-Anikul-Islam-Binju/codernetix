@@ -23,7 +23,7 @@ class HomeController extends Controller
         $client = Client::where('status',1)->get();
         $service = Service::where('status',1)->get();
         $team = Team::where('status',1)->get();
-        $project = Project::where('status',1)->get();
+        $project = Project::where('status',1)->limit(3)->get();
         $product  = Product::where('status',1)->get();
         return view('frontend.index',compact('technology','client','service','team','project','product'));
     }

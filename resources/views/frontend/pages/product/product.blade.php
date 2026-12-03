@@ -1,46 +1,39 @@
 @extends('frontend.app')
 @section('content')
 
-<div class="container-fluid bg-breadcrumb">
-    <div class="container text-center py-5" style="max-width: 900px;">
-        <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Our Product</h4>
-        <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
-            <li class="breadcrumb-item"><a href="/">Home</a></li>
-            <li class="breadcrumb-item"><a href="#">Pages</a></li>
-            <li class="breadcrumb-item active text-primary">Product</li>
-        </ol>
-    </div>
-</div>
-
-
+    <!-- product section -->
     @if($product->count() > 0)
-        <div class="container-fluid service py-5">
-            <div class="container py-5">
-                <div class="text-center mx-auto pb-5 wow fadeInUp" data-wow-delay="0.2s" style="max-width: 800px;">
-                    <h4 class="text-primary">Our Product</h4>
-                    <h1 class="display-5 mb-4">Products Ready For Sale</h1>
-                    <p class="mb-0"> Codernetix offers ready-to-buy products and services, combining top quality with cost efficiency. Get solutions that save development time, deliver fast results, and provide maximum value for your business.
-                    </p>
+    <section class="relative z-10 overflow-hidden bg-transparent z-10 py-28 lg:py-36">
+        <div class="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-red-600/10 blur-3xl"></div>
+        <div class="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#41BA7E]/10 blur-3xl"></div>
+        <div class="relative mx-auto container px-5 lg:px-8">
+            <div class="animate__animated animate__fadeInUp mx-auto mb-14 max-w-3xl text-center">
+                <div class="mb-4 flex items-center justify-center gap-3">
+                    <span class="h-[2px] w-9 bg-red-500"></span>
+                    <span class="text-lg font-semibold text-[#41BA7E]">Our Products</span>
+                    <span class="h-[2px] w-9 bg-[#41BA7E]"></span>
                 </div>
-                <div class="row g-4">
-                    @foreach($product as $productData)
-                        <div class="col-md-6 col-lg-4 wow fadeInUp h-100" data-wow-delay="0.2s">
-                            <div class="service-item">
-                                <div class="service-img">
-                                    <img style="height: 250px;" src="{{asset('images/product/'. $productData->image )}}" class="img-fluid rounded-top w-100" alt="Image">
-                                </div>
-                                <div class="rounded-bottom p-4">
-                                    <a href="{{route('product.details',$productData->id)}}" class="h4 d-inline-block mb-4">{{$productData->title}}</a>
-                                    <a class="btn btn-primary rounded-pill py-2 px-4" href="{{route('product.details',$productData->id)}}">Learn Project Details</a>
-                                </div>
-                            </div>
+                <h2 class="text-3xl font-bold text-white md:text-4xl lg:text-5xl"><span class="bg-gradient-to-r from-red-500 to-[#41BA7E] bg-clip-text text-transparent">Explore Our Digital Solutions</span></h2>
+                <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-gray-400">Discover innovative software products designed to simplify business processes, improve efficiency, and support long-term digital growth.</p>
+            </div>
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+                @foreach($product as $productData)
+                <article class="group animate__animated animate__fadeInUp flex h-full flex-col overflow-hidden rounded-2xl border border-[#41BA7E]/30 bg-[#111111] transition-all duration-500 hover:-translate-y-2 hover:border-[#41BA7E] hover:shadow-[0_0_30px_rgba(65,186,126,0.25)]">
+                    <div class="relative aspect-[16/10] overflow-hidden bg-[#191919]">
+                        <img src="{{asset('images/product/'. $productData->image )}}" alt="Smart Retail and Online Commerce Management" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6">
+                        <h3 class="text-xl font-bold leading-snug text-white transition-colors duration-300 group-hover:text-[#41BA7E]">{{$productData->title}}</h3>
+                        <div class="mt-auto pt-7">
+                            <div class="mb-5 h-px bg-white/10"></div>
+                            <a href="{{route('product.details',$productData->id)}}" class="inline-flex w-full items-center justify-between text-sm font-semibold text-[#41BA7E] transition-colors duration-300 hover:text-red-500">Explore Product <i class="bx bx-right-arrow-alt text-2xl transition-transform duration-300 group-hover:translate-x-2"></i></a>
                         </div>
-                    @endforeach
-                </div>
+                    </div>
+                </article>
+                @endforeach
             </div>
         </div>
+    </section>
     @endif
-
-
 
 @endsection

@@ -91,7 +91,7 @@
     <div class="leftside-menu">
         <a href="{{route('dashboard')}}" class="logo logo-light">
             <span class="logo-lg">
-                <img src="{{asset($siteSetting->logo)}}" alt="logo" style="height: 50px;">
+                <img src="{{asset($siteSetting->logo)}}" alt="logo" style="height: 35px;">
             </span>
             <span class="logo-sm">
                 <img src="{{asset($siteSetting->logo)}}" alt="small logo">

@@ -2,7 +2,7 @@
 @section('content')
 
 <!-- project section -->
-<section class="relative overflow-hidden z-10 bg-transparent py-20 lg:py-36">
+<section class="relative overflow-hidden z-10 bg-transparent py-28 lg:py-36">
     <div class="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#41BA7E]/10 blur-3xl"></div>
     <div class="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-red-600/10 blur-3xl"></div>
     <div class="relative mx-auto container px-5 lg:px-8">

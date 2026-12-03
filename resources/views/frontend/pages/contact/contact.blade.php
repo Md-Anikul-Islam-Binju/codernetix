@@ -1,6 +1,6 @@
 @extends('frontend.app')
 @section('content')
-    <section class="relative isolate z-10 overflow-hidden bg-transparent py-20 lg:py-36">
+    <section class="relative isolate z-10 overflow-hidden bg-transparent py-28 lg:py-36">
         <div class="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-red-600/10 blur-3xl"></div>
         <div class="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#41BA7E]/10 blur-3xl"></div>
         <div class="relative mx-auto container px-5 lg:px-8">

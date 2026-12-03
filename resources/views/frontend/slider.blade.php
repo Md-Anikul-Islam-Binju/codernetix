@@ -26,9 +26,9 @@
                                    {{$sliderData->title}}
                                 </span>
                             </h1>
-                            <p class="mx-auto mt-8 max-w-2xl text-base leading-8 text-white lg:ml-auto lg:mr-0"">
-                                {!! $sliderData->details !!} hee
-                            </p>
+                            <div style="color: #ffffff !important;" class="mx-auto mt-8 max-w-2xl text-base leading-8 lg:ml-auto lg:mr-0 custom-slider-text">
+                                {!! $sliderData->details !!}
+                            </div>
 
                             <!-- Buttons -->
                             <div class="mt-8 flex flex-wrap items-center justify-center gap-4 lg:justify-end">

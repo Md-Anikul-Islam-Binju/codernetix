@@ -12,7 +12,7 @@
                     <div class="absolute -left-3 -top-3 h-24 w-24 rounded-tl-3xl border-l-2 border-t-2 border-[#41BA7E]"></div>
                     <div class="absolute -bottom-3 -right-3 h-24 w-24 rounded-br-3xl border-b-2 border-r-2 border-red-500"></div>
                     <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-[#111111]">
-                        <img src="{{URL::to('frontend/image/about.png')}}" alt="Codernetix professional technology workspace" class="h-[420px] w-full object-cover transition-transform duration-700 group-hover:scale-105 sm:h-[500px]" loading="lazy">
+                        <img src="{{URL::to('frontend/image/aboutus.jpeg')}}" alt="Codernetix professional technology workspace" class="h-[420px] w-full object-cover transition-transform duration-700 group-hover:scale-105 sm:h-[500px]" loading="lazy">
                         <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
                     </div>
                     <div class="absolute -right-2 top-8 rounded-xl border border-[#41BA7E]/40 bg-[#101010]/95 px-5 py-4 shadow-xl backdrop-blur-md sm:-right-5">

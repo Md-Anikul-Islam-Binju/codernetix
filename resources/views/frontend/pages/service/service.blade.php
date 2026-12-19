@@ -20,7 +20,7 @@
                 <div class="animate__animated animate__fadeInRight lg:order-2">
                     <div class="group relative mx-auto max-w-xl">
                         <div class="absolute inset-0 rounded-full bg-[#41BA7E]/10 blur-3xl"></div>
-                        <img src="{{URL::to('frontend/image/sv-1.png')}}" alt="Custom software and AI development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                        <img src="{{URL::to('frontend/image/ai-ml.png')}}" alt="Custom software and AI development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
                     </div>
                 </div>
                 <div class="animate__animated animate__fadeInLeft lg:order-1">
@@ -58,7 +58,7 @@
                 <div class="animate__animated animate__fadeInLeft">
                     <div class="group relative mx-auto max-w-xl">
                         <div class="absolute inset-0 rounded-full bg-red-600/10 blur-3xl"></div>
-                        <img src="{{URL::to('frontend/image/sv-2.png')}}" alt="Web application development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                        <img src="{{URL::to('frontend/image/wad.png')}}" alt="Web application development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
                     </div>
                 </div>
                 <div class="animate__animated animate__fadeInRight">
@@ -97,7 +97,7 @@
                 <div class="animate__animated animate__fadeInRight lg:order-2">
                     <div class="group relative mx-auto max-w-xl">
                         <div class="absolute inset-0 rounded-full bg-[#41BA7E]/10 blur-3xl"></div>
-                        <img src="{{URL::to('frontend/image/sv-3.png')}}" alt="Mobile application development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                        <img src="{{URL::to('frontend/image/mad.png')}}" alt="Mobile application development" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
                     </div>
                 </div>
                 <div class="animate__animated animate__fadeInLeft lg:order-1">
@@ -135,7 +135,7 @@
                 <div class="animate__animated animate__fadeInLeft">
                     <div class="group relative mx-auto max-w-xl">
                         <div class="absolute inset-0 rounded-full bg-red-600/10 blur-3xl"></div>
-                        <img src="{{URL::to('frontend/image/sv-4.png')}}" alt="Cloud and hardware migration" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                        <img src="{{URL::to('frontend/image/chm.png')}}" alt="Cloud and hardware migration" class="relative z-10 h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
                     </div>
                 </div>
                 <div class="animate__animated animate__fadeInRight">
